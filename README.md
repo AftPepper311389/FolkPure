@@ -59,7 +59,7 @@ FolkPure 是经过精心优化的 AxManager 分支，带来以下改进：
 克隆仓库并使用 Android Studio 或 Gradle 进行构建：
 
 ```bash
-git clone https://github.com/matsuzaka-yuki/FolkPure.git
+git clone https://github.com/AftPepper311389/FolkPure.git
 cd FolkPure
 ./gradlew assembleDebug
 ```
